@@ -9,7 +9,7 @@ A dokumentáció következő soraiban végigmegyünk a mellékelt fájlok főbb 
 - MySqlConnector: az adatbázissal való kommunikációra szolgál
 
 A különböző fájlok magyarázatáért, leírásáért kattintson az oldalsó sávon a fájl nevére vagy keresse ki a következő listából:
-* [addCard.py](https://github.com/vbence121/Raspberry/wiki/addCard.py)
 * [main.py](https://github.com/vbence121/Raspberry/wiki/main.py)
+* [addCard.py](https://github.com/vbence121/Raspberry/wiki/addCard.py)
 * [removeCard.py](https://github.com/vbence121/Raspberry/wiki/removeCard.py)
 * [/html](https://github.com/vbence121/Raspberry/wiki/html) (mappa mely tartalmazza az összes távoli menedzseléshez szükséges fájlt)
