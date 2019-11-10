@@ -1,4 +1,4 @@
-Ez a fájl csupán csak a kártya beolvasásáért és annak az adatbázisba történő illesztésével foglalkozik, projekt működéséhez azonban elengedhetetlen, ezért később az itt definiált függvényeket fel fogjuk később használni (_lást `main.py` fájl leírása_).
+Ez a fájl csupán csak a kártya beolvasásáért és annak az adatbázisba történő illesztésével foglalkozik, projekt működéséhez azonban elengedhetetlen, ezért később az itt definiált függvényeket fel fogjuk később használni (_lásd `main.py` fájl leírása_).
 
 A kód elég egyszerűen kezdődik, az első pár sorban szimplán beimportáljuk a szükséges könyvtárakat, előkészítjük a Raspberry GPIO portjait használatra és készítünk egy RFID típusú objektumot.
 
