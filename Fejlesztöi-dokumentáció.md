@@ -13,3 +13,4 @@ A különböző fájlok magyarázatáért, leírásáért kattintson az oldalsó
 * [addCard.py](https://github.com/vbence121/Raspberry/wiki/addCard.py)
 * [removeCard.py](https://github.com/vbence121/Raspberry/wiki/removeCard.py)
 * [/html](https://github.com/vbence121/Raspberry/wiki/html) (mappa mely tartalmazza az összes távoli menedzseléshez szükséges fájlt)
+* [pinout](https://github.com/vbence121/Raspberry/wiki/_Sidebar/pinout)
